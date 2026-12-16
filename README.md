@@ -42,6 +42,9 @@ Les tests JUnit sont dans `src/test/java/restaurant` (22 tests, à vérifier ave
   `Notificateur`.
 - **Tests** : des doublures en lambda (faux notificateur, horloge fixe), sans vraie console
   ni vraie horloge.
+- ![Diagramme de classes](docs/uml.png)
+
+Source PlantUML : `docs/uml.puml`.
 
 ## Fiches des patterns
 
